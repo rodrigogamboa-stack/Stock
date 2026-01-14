@@ -657,7 +657,7 @@ export default function App() {
           <div>
             <div className="mb-4">
               <img
-                src="Public/logo-neo-negro.svg"
+                src="/logo-neo-negro.svg"
                 alt="Neoethicals Inventory Suite"
                 className="h-16 object-contain"
               />
